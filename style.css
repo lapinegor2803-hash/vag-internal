@@ -1,0 +1,167 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #000000;
+  color: #e00000;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  width: 90%;
+  max-width: 440px;
+  padding: 42px 32px;
+  background: #000000;
+  border: 1px solid #650000;
+  text-align: center;
+  box-shadow: 0 15px 50px #000000;
+}
+
+.logo img {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 25px;
+}
+
+h1 {
+  font-size: 19px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  color: #e00000;
+}
+
+.subtitle {
+  color: #a00000;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 42px;
+}
+
+.login-form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-size: 11px;
+  color: #c40000;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  background: #000000;
+  border: 1px solid #650000;
+  color: #ff2222;
+  outline: none;
+  margin-bottom: 18px;
+}
+
+input:focus {
+  border-color: #e00000;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #260000;
+  border: 1px solid #a00000;
+  color: #ff2222;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #450000;
+}
+
+footer {
+  margin-top: 42px;
+  color: #790000;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+#message {
+  color: #e00000;
+  font-size: 12px;
+  text-align: center;
+}
+
+#main-menu {
+  width: 90%;
+  max-width: 600px;
+  padding: 35px;
+  background: #000000;
+  border: 1px solid #650000;
+  text-align: center;
+}
+
+.menu-header {
+  border-bottom: 1px solid #650000;
+  padding-bottom: 25px;
+  margin-bottom: 30px;
+}
+
+.menu-header h1 {
+  font-size: 42px;
+  letter-spacing: 8px;
+}
+
+.menu-header p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #a00000;
+}
+
+.status {
+  font-size: 10px;
+  color: #790000;
+  margin-top: 20px;
+}
+
+.menu-content h2 {
+  font-size: 16px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.menu-content button {
+  display: block;
+  margin: 12px 0;
+}
+
+#main-menu footer {
+  margin-top: 35px;
+}
+
+.section-page {
+  width: 90%;
+  max-width: 600px;
+  padding: 35px;
+  background: #000000;
+  border: 1px solid #650000;
+  text-align: center;
+}
+
+.archive-content {
+  margin: 35px 0;
+  padding: 25px 10px;
+  border-top: 1px solid #650000;
+  border-bottom: 1px solid #650000;
+  color: #a00000;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 2;
+}
