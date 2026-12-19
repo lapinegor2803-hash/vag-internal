@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВАГ — Внутренняя система</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- СТРАНИЦА АВТОРИЗАЦИИ -->
+  <div class="login-container">
+
+    <div class="logo">
+      <img src="https://i.postimg.cc/t4x79JPx/973348e9-cad7-4849-a058-11c5bb78f415.png" alt="Эмблема ВАГ">
+    </div>
+
+    <h1>ВНУТРЕННЯЯ СИСТЕМА</h1>
+    <p class="subtitle">ВРЕМЕННОЕ АГЕНТСТВО ГАЛИНЫ</p>
+
+    <div class="login-form">
+      <label for="password">ПАРОЛЬ ДОСТУПА</label>
+      <input type="password" id="password" placeholder="Введите пароль...">
+      <button onclick="login()">АВТОРИЗАЦИЯ</button>
+      <p id="message"></p>
+    </div>
+
+    <footer>UNAUTHORIZED ACCESS IS PROHIBITED</footer>
+
+  </div>
+
+
+  <!-- ГЛАВНОЕ МЕНЮ -->
+  <div id="main-menu" style="display: none;">
+
+    <div class="menu-header">
+      <h1>ВАГ</h1>
+      <p>ВРЕМЕННОЕ АГЕНТСТВО ГАЛИНЫ</p>
+      <div class="status">ВНУТРЕННЯЯ СИСТЕМА | ONLINE</div>
+    </div>
+
+    <div class="menu-content">
+      <h2>ГЛАВНОЕ МЕНЮ</h2>
+
+      <button onclick="openArchive()">АРХИВ</button>
+      <button onclick="showEmployeesError()">СОТРУДНИКИ</button>
+      <button onclick="openIncidents()">ИНЦИДЕНТЫ</button>
+    </div>
+
+    <footer>WAG INTERNAL NETWORK</footer>
+
+  </div>
+
+
+
+  <!-- АРХИВ -->
+  <div id="archive-page" class="section-page" style="display: none;">
+
+    <h1>АРХИВ ДОКУМЕНТОВ</h1>
+    <p class="subtitle">ЦЕНТРАЛЬНОЕ ХРАНИЛИЩЕ ВАГ</p>
+
+    <div class="archive-content">
+      <p>ДОСТУП К АРХИВУ ПОЛУЧЕН</p>
+      <button onclick="openDocument()">ДОКУМЕНТ №001 — ОБЩИЕ ПОЛОЖЕНИЯ</button>
+      <button>ДОКУМЕНТ №002 — КЛАССИФИКАЦИЯ ВРЕМЕННЫХ НАРУШЕНИЙ</button>
+
+<button>ДОКУМЕНТ №003 — ПРОТОКОЛ ВЗАИМОДЕЙСТВИЯ С ОБЪЕКТАМИ</button>
+    </div>
+
+<div id="document-page" style="display: none;">
+
+  <h2>ДОКУМЕНТ №001</h2>
+  <p>ОБЩИЕ ПОЛОЖЕНИЯ</p>
+
+  <div class="archive-content">
+    <p>ВРЕМЕННОЕ АГЕНТСТВО ГАЛИНЫ</p>
+    <p>СТАТУС: ДЕЙСТВУЮЩИЙ</p>
+    <p>Данный документ устанавливает общие положения внутренней деятельности Агентства.</p>
+    <p>Все сотрудники обязаны соблюдать установленные правила и регламенты.</p>
+    <p>Несанкционированное распространение внутренних материалов запрещено.</p>
+  </div>
+
+  <button onclick="closeDocument()">НАЗАД К ДОКУМЕНТАМ</button>
+
+</div>
+
+    <button onclick="backToMenu()">ВЕРНУТЬСЯ В ГЛАВНОЕ МЕНЮ</button>
+
+  </div>
+
+<!-- ИНЦИДЕНТЫ -->
+<div id="incidents-page" class="section-page" style="display: none;">
+
+  <h1>ИНЦИДЕНТ №001</h1>
+  <p class="subtitle">ЖУРНАЛ ВНУТРЕННИХ ПРОИСШЕСТВИЙ</p>
+
+  <div class="archive-content">
+
+    <img
+      src="https://i.postimg.cc/0jZ6LBLW/fe8d7f82-701d-4ae3-8d0e-61071bfe1a25.png"
+      alt="Часы в главном зале ВАГ"
+      style="width: 100%; max-width: 500px;"
+    >
+
+    <p>ЧАСЫ В ГЛАВНОМ ЗАЛЕ СЛОМАЛИСЬ.</p>
+
+  </div>
+
+  <button onclick="closeIncidents()">ВЕРНУТЬСЯ В ГЛАВНОЕ МЕНЮ</button>
+
+</div>
+  <script src="script.js"></script>
+
+</body>
+</html>
